@@ -1,5 +1,7 @@
 # TeamPulse — Privacy-First AI Team Sentiment Dashboard
 
+[![Tests](https://github.com/BHhhh-123/TeamPulse/actions/workflows/test.yml/badge.svg)](https://github.com/BHhhh-123/TeamPulse/actions/workflows/test.yml)
+
 **Sense your organization's pulse. No individual tracking. No surveillance.**
 
 TeamPulse extracts **overall sentiment trends, hot topics, and employee suggestions** from public team chat channels, presenting them as anonymized, team-level aggregate reports to help leadership make better decisions — without ever identifying or monitoring individuals.
