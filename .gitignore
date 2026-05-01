@@ -1,0 +1,28 @@
+# API Key — 绝对不能提交
+.env
+
+# 聚合缓存 — 运行时生成
+data/*_cache.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Claude Code 工作文件
+.claude/
+任务要求.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
